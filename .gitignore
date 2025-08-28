@@ -1,0 +1,14 @@
+# Ignore all CSV files
+*.csv
+
+# Except these files
+!Label_Products.csv
+
+# Ignore all Excel files
+*.xlsx
+
+# Except this file
+!Best_Seller_Tags.xlsx
+
+.env 
+Extract_Data/*
